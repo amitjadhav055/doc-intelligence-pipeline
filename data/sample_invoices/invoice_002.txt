@@ -1,0 +1,41 @@
+TAX INVOICE
+
+From:
+Global Office Solutions
+MG Road, Bangalore - 560001
+GST No: 29AABCG5678H1ZP
+Contact: +91 98765 43210
+
+To:
+Carpet Court Australia (India Office)
+Andheri East, Mumbai - 400093
+PO Number: CC-PO-78234
+
+Invoice No: GOS/2025/3301
+Date: 03 August 2025
+Payment Due: 17 August 2025
+
+DESCRIPTION OF GOODS/SERVICES:
+------------------------------------------------------------------
+Sr | Description                    | Qty | Rate      | Amount
+------------------------------------------------------------------
+1  | A4 Copy Paper (500 sheets/ream) |  50 | 320.00    | 16,000.00
+2  | Printer Cartridge HP 685 Black  |  12 | 1,150.00  | 13,800.00
+3  | Printer Cartridge HP 685 Color  |   8 | 1,450.00  | 11,600.00
+4  | Whiteboard Markers (pack of 10) |  20 | 180.00    |  3,600.00
+5  | File Folders - A4 (pack of 50)  |  15 | 420.00    |  6,300.00
+------------------------------------------------------------------
+                                      Subtotal:      51,300.00
+                                      CGST  9%:       4,617.00
+                                      SGST  9%:       4,617.00
+                                      TOTAL:         60,534.00
+------------------------------------------------------------------
+
+Amount in Words: Rupees Sixty Thousand Five Hundred Thirty Four Only
+
+Terms & Conditions:
+- Goods once sold will not be taken back
+- Interest @18% p.a. will be charged on overdue payments
+- Subject to Bangalore jurisdiction
+
+Authorised Signatory: [Signed]

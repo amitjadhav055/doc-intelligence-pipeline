@@ -1,0 +1,13 @@
+.env
+*.env
+__pycache__/
+*.py[cod]
+venv/
+env/
+.venv/
+*.egg-info/
+data/outputs/*.json
+.DS_Store
+*.log
+.idea/
+.vscode/

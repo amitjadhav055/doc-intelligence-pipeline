@@ -1,0 +1,45 @@
+INVOICE
+
+Vendor: TechSupplies India Pvt. Ltd.
+Address: 45, MIDC Industrial Area, Pune, Maharashtra - 411019
+GSTIN: 27AADCT1234F1Z5
+
+Invoice Number: TSI-2025-00891
+Invoice Date: 15 July 2025
+Due Date: 14 August 2025
+Payment Terms: Net 30
+
+Bill To:
+Prodware Solutions Pvt. Ltd.
+Thane, Maharashtra - 400601
+PO Reference: PO-2025-4421
+
+-------------------------------------------
+ITEMS
+-------------------------------------------
+1. Laptop - Dell Latitude 5540
+   Qty: 3 | Unit Price: INR 72,500.00 | Total: INR 2,17,500.00
+
+2. Wireless Mouse - Logitech MX Master 3
+   Qty: 5 | Unit Price: INR 4,200.00 | Total: INR 21,000.00
+
+3. USB-C Docking Station
+   Qty: 3 | Unit Price: INR 8,900.00 | Total: INR 26,700.00
+
+4. Annual Software License - MS Office 365
+   Qty: 10 | Unit Price: INR 6,500.00 | Total: INR 65,000.00
+
+-------------------------------------------
+Subtotal:        INR 3,30,200.00
+GST @18%:        INR  59,436.00
+-------------------------------------------
+TOTAL AMOUNT:    INR 3,89,636.00
+-------------------------------------------
+
+Bank Details:
+Bank: HDFC Bank
+Account Number: 50200012345678
+IFSC: HDFC0001234
+Account Name: TechSupplies India Pvt. Ltd.
+
+Notes: Payment via RTGS/NEFT only. Please include invoice number in transfer reference.
